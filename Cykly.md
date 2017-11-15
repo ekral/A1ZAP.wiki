@@ -2,7 +2,7 @@ Vyzkoušete si následující příklady naprogramovat sami a ověřte vaše ře
 
 * Pomocí cyklu while a poté cyklu for vypište následující posloupnosti:
 
-  - **0,1,2,3,4** Nejprve definujeme iterační proměnnou a inicializujeme ji na hodnotu *0* příkazem ```int i = 0;``` poté otestujeme zda platí podmínka ```i < 5``` a pokud platí tak vypíšeme hodnotu proměnné *i* na konzoli a pak zvýšíme její hodnotu o *1* pomocí operátoru inkrementace  ```++i```. Pokud podmínka neplatí, tak se cyklus ukončí. Po inkrementaci se celý cyklus opakuje a znovu začínám testem podmínky. 
+  - **0,1,2,3,4** Nejprve definujeme iterační proměnnou a inicializujeme ji na hodnotu *0* příkazem ```int i = 0;``` poté otestujeme zda platí podmínka ```i < 5``` a pokud platí tak vypíšeme hodnotu proměnné *i* na konzoli a pak zvýšíme její hodnotu o *1* pomocí operátoru inkrementace  ```++i```. Pokud podmínka neplatí, tak se cyklus ukončí. Po inkrementaci se celý cyklus opakuje a znovu začíná testem podmínky. 
 
     ```c#
     int i = 0;
