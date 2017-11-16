@@ -1,3 +1,5 @@
+Vyzkoušejte si následující příklady naprogramovat sami a ověřte vaše řešení se vzorovým řešením. Nejprve je lepší odladit program bez vstupu od uživatele a teprve poté dodělat vstup například z konzole. 
+
 - Výpočet splátky [uroku](http://www.aristoteles.cz/matematika/financni_matematika/hypoteka-vypocet.php)
     ```c#
     int pocetLetSplaceni = 20;
