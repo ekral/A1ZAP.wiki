@@ -1,4 +1,4 @@
-Vyzkoušete si následující příklady naprogramovat sami a ověřte vaše řešení se vzorovým řešením.
+Vyzkoušete si následující příklady naprogramovat sami a ověřte vaše řešení se vzorovým řešením. V reálných programech používáme většinou cyklus **for** pokud známe předem počet opakování, cyklus **while** pokud předem neznáme počet opakování a cyklus **do-while** pokud neznáme počet opakování, ale chceme cyklus provést minimálně jednou. V některých následujících příkladech používáme cyklus *while* jen pro procvičení a v produkčním kódu bychom použili ve většině případů cyklus *for*.
 
 * Pomocí cyklu while a poté cyklu for vypište následující posloupnosti:
 
