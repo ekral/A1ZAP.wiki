@@ -1,0 +1,1 @@
+- Výpočet splátky [uroku](http://www.aristoteles.cz/matematika/financni_matematika/hypoteka-vypocet.php)
