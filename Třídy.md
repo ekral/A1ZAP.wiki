@@ -1,6 +1,7 @@
 Vyzkoušete si následující příklady naprogramovat sami a ověřte vaše řešení se vzorovým řešením.
 
 - **Vytvořte třídu pro výpočet splátky [úroku](http://www.aristoteles.cz/matematika/financni_matematika/hypoteka-vypocet.php)** Následující řešení je zjednodušené a chybí v něm zapouzdření a možná optimalizace.
+
     - Definice třídy
     ```c#
     class Hypoteka
