@@ -37,12 +37,13 @@ Vyzkoušete si následující příklady naprogramovat sami a ověřte vaše ře
     ```
     - Použití
     ```c#
-        static void Main(string[] args)
+    static void Main(string[] args)
     {
-        Hypoteka hypoteka1 = new Hypoteka(10, 2, 1000000);
-        double splatka = hypoteka1.VratSplatku();
+        Hypoteka hypoteka = new Hypoteka(10, 2, 1000000);
+        double splatka = hypoteka.VratSplatku();
 
-        Console.WriteLine($"Kdyz si pujcis {hypoteka1.dluh} Kc a budes je splacet {hypoteka1.pocetLetSplaceni} let, tak kazdy mesic budes platit {hypoteka1.VratSplatku():F2} Kc");
-        Console.WriteLine($"Celkem zaplatis {hypoteka1.VratCelkovouCastku():F2}");
+        Console.WriteLine($"Kdyz si pujcis {hypoteka.dluh} Kc na {hypoteka.pocetLetSplaceni} let");
+        Console.WriteLine($"tak budes mesicne platit {hypoteka.VratSplatku():F2} Kc");
+        Console.WriteLine($"Celkem zaplatis {hypoteka.VratCelkovouCastku():F2}");
     }
     ```
