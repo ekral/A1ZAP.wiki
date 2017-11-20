@@ -24,7 +24,7 @@ Vyzkoušejte si následující příklady naprogramovat sami a ověřte vaše ř
     double obsah = Math.PI * polomer * polomer;
     ```
 ## Výpočet výše splátky hypotéky
-    - Vytvořte program pro výpočet výše [splátky hypotéky](http://www.aristoteles.cz/matematika/financni_matematika/hypoteka-vypocet.php).
+   - Vytvořte program pro výpočet výše [splátky hypotéky](http://www.aristoteles.cz/matematika/financni_matematika/hypoteka-vypocet.php).
     ```c#
     int pocetLetSplaceni = 20;
     double rocniUrokProcenta = 2;
