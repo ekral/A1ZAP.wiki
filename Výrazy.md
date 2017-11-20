@@ -13,7 +13,7 @@ Vyzkoušejte si následující příklady naprogramovat sami a ověřte vaše ř
     double sirka = 2.0;
     double delka = 3.0;
     
-    double obvod = delka + sirka;
+    double obvod = 2 * (delka + sirka);
     double obsah = delka * sirka;
     ```
   - **Kruh** Kód je obdobný jako předcházející, ale tentokrát budeme potřebovat hodnotu konstanty **PI**, která je definovaná ve třídě *Math* jako konstanta **Math.PI**. Pro druhou mocninu v obsahu nemusíme používat žádnou metodu, a je vhodnější a rychlejší prostě jednoduše použít výraz *polomer * polomer*;
