@@ -5,7 +5,7 @@ Vyzkoušejte si následující příklady naprogramovat sami a ověřte vaše ř
     ```c#
     double delkaStrany = 5.0;
 
-    double obvod = 2.0 * delkaStrany;
+    double obvod = 4.0 * delkaStrany;
     double obsah = delkaStrany * delkaStrany;
     ```
   - **Obdélník** Postupujeme stejně jako u čtverce, ale tentokrát máme rozměry definované pomocí dvou proměnných *delka* a *sirka*.
