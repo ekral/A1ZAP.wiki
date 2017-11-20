@@ -4,6 +4,7 @@ Vyzkoušejte si následující příklady naprogramovat sami a ověřte vaše ř
   - **Čtverec** Nejprve definujeme proměnnou typu *double*, tedy desetinné číslo, s názvem *delkaStrany* a poté definujeme proměnné *obvod* a *obsah*, opět typu *double*, kterým hned při inicializaci přiřadíme hodnoty pomocí výrazů pro výpočet obvodu a obsahu.
     ```c#
     double delkaStrany = 5;
+
     double obvod = 2 * delkaStrany;
     double obsah = delkaStrany * delkaStrany;
     ```
@@ -14,6 +15,13 @@ Vyzkoušejte si následující příklady naprogramovat sami a ověřte vaše ř
     
     double obvod = delka + sirka;
     double obsah = delka * sirka;
+    ```
+  - **Kruh** Kód je obdobný jako předcházející, ale tentokrát budeme potřebovat hodnotu konstanty **PI**, která je definovaná ve třídě *Math* jako statický field **Math.PI**. Pro druhou mocninu v obsahu nemusíme používat žádnou metodu, a je vhodnější a rychlejší prostě jednoduše použít výraz *polomer * polomer*;
+    ```c#
+    double polomer = 3.0;
+    
+    double obvod = 2.0 * Math.PI * polomer;
+    double obsah = Math.PI * polomer * polomer;
     ```
 - Výpočet [splátky úroku](http://www.aristoteles.cz/matematika/financni_matematika/hypoteka-vypocet.php)
     ```c#
