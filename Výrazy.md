@@ -1,22 +1,22 @@
 Vyzkoušejte si následující příklady naprogramovat sami a ověřte vaše řešení se vzorovým řešením. Nejprve je lepší odladit program bez vstupu od uživatele a teprve poté dodělat vstup například z konzole. 
 
 - Spočítejte obvod a obsah následujících obrazců:
-  - **Čtverec** Nejprve definujeme proměnnou typu *double*, tedy desetinné číslo, s názvem *delkaStrany* a poté definujeme proměnné *obvod* a *obsah*, opět typu *double*, kterým hned při inicializaci přiřadíme hodnoty pomocí výrazů pro výpočet obvodu a obsahu.
+  - **Čtverec** Nejprve definujeme proměnnou typu *double*, tedy desetinné číslo, s názvem *delkaStrany* a poté definujeme proměnné *obvod* a *obsah*, opět typu *double*, kterým hned při inicializaci přiřadíme hodnoty pomocí výrazů pro výpočet obvodu a obsahu. Numerickou konstantu typu *double* je dobré zapisovat vždy včetně desetinné tečky, tedy například 5.0 místo jen 5. V tomto případě jde ale jen o doporučení, kód jde přeložit správně v obou případech, jen v některých případech by překladač mohl vyhodnotit výraz *(2/3)* jako celé číslo a například při dělení zaukrouhlovat dolů, místo *(2.0/3.0)* což vyhodnotí jako desetinné číslo.
     ```c#
-    double delkaStrany = 5;
+    double delkaStrany = 5.0;
 
-    double obvod = 2 * delkaStrany;
+    double obvod = 2.0 * delkaStrany;
     double obsah = delkaStrany * delkaStrany;
     ```
   - **Obdélník** Postupujeme stejně jako u čtverce, ale tentokrát máme rozměry definované pomocí dvou proměnných *delka* a *sirka*.
     ```c#
-    double sirka = 2;
-    double delka = 3;
+    double sirka = 2.0;
+    double delka = 3.0;
     
     double obvod = delka + sirka;
     double obsah = delka * sirka;
     ```
-  - **Kruh** Kód je obdobný jako předcházející, ale tentokrát budeme potřebovat hodnotu konstanty **PI**, která je definovaná ve třídě *Math* jako statický field **Math.PI**. Pro druhou mocninu v obsahu nemusíme používat žádnou metodu, a je vhodnější a rychlejší prostě jednoduše použít výraz *polomer * polomer*;
+  - **Kruh** Kód je obdobný jako předcházející, ale tentokrát budeme potřebovat hodnotu konstanty **PI**, která je definovaná ve třídě *Math* jako konstanta **Math.PI**. Pro druhou mocninu v obsahu nemusíme používat žádnou metodu, a je vhodnější a rychlejší prostě jednoduše použít výraz *polomer * polomer*;
     ```c#
     double polomer = 3.0;
     
