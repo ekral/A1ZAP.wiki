@@ -23,8 +23,8 @@ Vyzkoušejte si následující příklady naprogramovat sami a ověřte vaše ř
     double obvod = 2.0 * Math.PI * polomer;
     double obsah = Math.PI * polomer * polomer;
     ```
-## Výpočet [splátky hypotéky](http://www.aristoteles.cz/matematika/financni_matematika/hypoteka-vypocet.php) 
-Vytvořte program pro výpočet výši splátky hypotéky.
+## Výpočet výše splátky hypotéky
+    - Vytvořte program pro výpočet výše [splátky hypotéky](http://www.aristoteles.cz/matematika/financni_matematika/hypoteka-vypocet.php).
     ```c#
     int pocetLetSplaceni = 20;
     double rocniUrokProcenta = 2;
