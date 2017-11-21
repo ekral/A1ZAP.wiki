@@ -23,7 +23,7 @@ Vyzkoušejte si následující příklady naprogramovat sami a ověřte vaše ř
     double obvod = 2.0 * Math.PI * polomer;
     double obsah = Math.PI * polomer * polomer;
     ```
-  - **Trojúhelník** zadaný délkami stran s využitím (Heronova vzorce)[https://cs.wikipedia.org/wiki/Heronův_vzorec]. Tentokát musíme využít metody **Math.Sqrt** pro druhou odmocninu;
+  - **Trojúhelník** zadaný délkami stran s využitím [Heronova vzorce](https://cs.wikipedia.org/wiki/Heronův_vzorec). Tentokát musíme využít metody **Math.Sqrt** pro druhou odmocninu;
     ```c#
     double a = 4;
     double b = 13;
