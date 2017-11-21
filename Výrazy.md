@@ -23,6 +23,17 @@ Vyzkoušejte si následující příklady naprogramovat sami a ověřte vaše ř
     double obvod = 2.0 * Math.PI * polomer;
     double obsah = Math.PI * polomer * polomer;
     ```
+  - **Trojúhelník** zadaný délkami stran s využitím (Heronova vzorce)[https://cs.wikipedia.org/wiki/Heronův_vzorec]. Tentokát musíme využít metody **Math.Sqrt** pro druhou odmocninu;
+    ```c#
+    double a = 4;
+    double b = 13;
+    double c = 15;
+
+    double obvod = a + b + c;
+
+    double s = obvod / 2;
+    double obsah = Math.Sqrt(s * (s - a) * (s - b) * (s - c));
+    ```
 ## Splátka hypotéky
   - Vytvořte program pro výpočet výše [splátky hypotéky](http://www.aristoteles.cz/matematika/financni_matematika/hypoteka-vypocet.php) .
     ```c#
