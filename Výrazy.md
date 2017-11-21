@@ -43,7 +43,7 @@ Vyzkoušejte si následující příklady naprogramovat sami a ověřte vaše ř
     double BMI = hmotnost / (vyska * vyska);
     ```
 ## Splátka hypotéky
-  - Vytvořte program pro výpočet výše [splátky hypotéky](http://www.aristoteles.cz/matematika/financni_matematika/hypoteka-vypocet.php).
+  - Vytvořte program pro výpočet výše [splátky hypotéky](http://www.aristoteles.cz/matematika/financni_matematika/hypoteka-vypocet.php). Tentokrát už pro výpočet mocniny v^n musíme musíme použít metodu **Math.Pow(v, n)**.
     ```c#
     int pocetLetSplaceni = 20;
     double rocniUrokProcenta = 2;
@@ -54,6 +54,4 @@ Vyzkoušejte si následující příklady naprogramovat sami a ověřte vaše ř
 
     double v = 1 / (1 + i);
     double splatka = (i * D) / (1 - Math.Pow(v, n));
-
-    Console.WriteLine($"Kdyz si pujcis {D} Kc a budes je splacet {pocetLetSplaceni} let, tak kazdy mesic budes platit {splatka:F2} Kc");
     ```
