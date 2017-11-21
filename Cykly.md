@@ -151,4 +151,31 @@ Vyzkoušete si následující příklady naprogramovat sami a ověřte vaše ře
         mocnina *= x;
     }
     ```
+##  Splátkový kalendář
+  - S využitím vzorce pro výpočet [splátky hypotéky](http://www.aristoteles.cz/matematika/financni_matematika/hypoteka-vypocet.php) vytvořte splátkový kalendář po měsících, kde uvedete aktuální výši dluhu, výši úroku a výši úmoru (splátka - úrok), tedy částky o kterou snížíte každý měsíc svůj dluh. 
+    ```c#
+    int pocetLet = 20;
+    double rocniSazbaProcenta = 2;
+    double pocatecniDluh = 1000000; // dluh
+
+    int pocetMesicu = pocetLet * 12; // pocet mesicu splaceni
+    double mesicniSazba = rocniSazbaProcenta / (12 * 100); // desetinne cislo
+
+    double v = 1 / (1 + mesicniSazba);
+    double splatka = (mesicniSazba * pocatecniDluh) / (1 - Math.Pow(v, pocetMesicu));
+
+    Console.WriteLine("Dluh            Úrok       Úmor");
+
+    double aktualniDluh = pocatecniDluh;
+
+    for (int i = 0; i <= pocetMesicu; i++)
+    {
+        double urok = mesicniSazba * aktualniDluh;
+        double umor = splatka - urok;
+
+        Console.WriteLine($"{aktualniDluh,12:F2} {urok,10:F2} {umor,10:F2} ");
+
+        aktualniDluh -= umor;
+    }       
+    ```
 
