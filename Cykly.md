@@ -152,7 +152,7 @@ Vyzkoušete si následující příklady naprogramovat sami a ověřte vaše ře
     }
     ```
 ##  Splátkový kalendář
-  - S využitím vzorce pro výpočet [splátky hypotéky](http://www.aristoteles.cz/matematika/financni_matematika/hypoteka-vypocet.php) vytvořte splátkový kalendář po měsících, kde uvedete aktuální výši dluhu, výši úroku a výši úmoru (splátka - úrok), tedy částky o kterou snížíte každý měsíc svůj dluh. Zápis ```{aktualniDluh,12:F2}``` se používá v [Interpolated Strings](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/interpolated-strings) a znamená že *aktualniDluh* bude zrovnaný na délku 12 znaků vpravo a bude mít dvě desetinná místa.
+  - S využitím vzorce pro výpočet [splátky hypotéky](http://www.aristoteles.cz/matematika/financni_matematika/hypoteka-vypocet.php) vytvořte splátkový kalendář po měsících, kde uvedete aktuální výši dluhu, výši úroku a výši úmoru (splátka - úrok), tedy částky o kterou snížíte každý měsíc svůj dluh. Zápis ```{aktualniDluh,12:F2}``` se používá v [Interpolated Strings](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/interpolated-strings) a znamená že *aktualniDluh* bude zarovnaný na délku 12 znaků vpravo a bude mít dvě desetinná místa.
     ```c#
     int pocetLet = 20;
     double rocniSazbaProcenta = 2;
