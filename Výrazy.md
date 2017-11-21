@@ -35,7 +35,7 @@ Vyzkoušejte si následující příklady naprogramovat sami a ověřte vaše ř
     double obsah = Math.Sqrt(s * (s - a) * (s - b) * (s - c));
     ```
 ## BMI Index
-  - Vytvořte program pro výpočet hodntoy [BMI Indexu](https://cs.wikipedia.org/wiki/Index_tělesné_hmotnosti).
+  - Vytvořte program pro výpočet hodnoty [BMI Indexu](https://cs.wikipedia.org/wiki/Index_tělesné_hmotnosti).
     ```c#
     double hmotnost = 75;
     double vyska = 1.87;
@@ -43,7 +43,7 @@ Vyzkoušejte si následující příklady naprogramovat sami a ověřte vaše ř
     double BMI = hmotnost / (vyska * vyska);
     ```
 ## Splátka hypotéky
-  - Vytvořte program pro výpočet výše [splátky hypotéky](http://www.aristoteles.cz/matematika/financni_matematika/hypoteka-vypocet.php) .
+  - Vytvořte program pro výpočet výše [splátky hypotéky](http://www.aristoteles.cz/matematika/financni_matematika/hypoteka-vypocet.php).
     ```c#
     int pocetLetSplaceni = 20;
     double rocniUrokProcenta = 2;
