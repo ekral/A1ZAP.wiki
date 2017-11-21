@@ -1,6 +1,6 @@
 Vyzkoušete si následující příklady naprogramovat sami a ověřte vaše řešení se vzorovým řešením. V reálných programech používáme většinou cyklus **for** pokud známe předem počet opakování, cyklus **while** pokud předem neznáme počet opakování a cyklus **do-while** pokud neznáme počet opakování, ale chceme cyklus provést minimálně jednou. V některých následujících příkladech používáme cyklus *while* jen pro procvičení a v produkčním kódu bychom použili ve většině případů cyklus *for*.
 
-* Pomocí cyklu while a poté cyklu for vypište následující posloupnosti:
+## Pomocí cyklu while a poté cyklu for vypište následující posloupnosti
 
   - **0,1,2,3,4** Nejprve definujeme iterační proměnnou a inicializujeme ji na hodnotu *0* příkazem ```int i = 0;``` poté otestujeme zda platí podmínka ```i < 5``` a pokud platí tak vypíšeme hodnotu proměnné *i* na konzoli a pak zvýšíme její hodnotu o *1* pomocí operátoru inkrementace  ```++i```. Pokud podmínka neplatí, tak se cyklus ukončí. Po inkrementaci se celý cyklus opakuje a znovu začíná testem podmínky. 
 
@@ -80,7 +80,7 @@ Vyzkoušete si následující příklady naprogramovat sami a ověřte vaše ře
         Console.WriteLine(i);
     }
     ```
-* Pomocí cyklu for vypište na terminál následující posloupnosti:
+## Pomocí cyklu for vypište na terminál následující posloupnosti
   - **lichá čísla z intervalu 10 až 100** 
       - První možností je využití modulo operátoru, kdy lichá čísla mají zbytek po celočíselném dělění číslem *2* roven *1*, výraz ```i % 2 == 1``` tedy musí být pravdivý.
         ```c#
@@ -117,7 +117,6 @@ Vyzkoušete si následující příklady naprogramovat sami a ověřte vaše ře
             Console.WriteLine(i);
         }
         ```
-
      
   - **čísla dělitelná 3 nebo 5 z intervalu 10 až 100** Číslo je dělitelné *třemi* pokud je zbytek po celočíselném dělění *třemi* roven *0* což zapíšeme výrazem ```i % 3 == 0``` a analogicky číslo je dělitelné *pěti*, pokud je zbytek po celočíselném dělění *pěti* roven *0* čemuž odpovídá výraz ```i % 5 == 0```. Pokud chceme zapsat podmínku že je číslo buď dělitelné *pěti* *nebo* dělitelné *třemi*, tak použijeme booleanovský výraz ```(i % 3 == 0) || (i % 5 == 0)```.
     ```c#
@@ -129,3 +128,15 @@ Vyzkoušete si následující příklady naprogramovat sami a ověřte vaše ře
         }
     }
     ```
+##  Faktorial
+  - S pomocí cyklu bez využití knihovních metod vytvořte výpočet [faktoriálu](https://cs.wikipedia.org/wiki/Faktoriál). Nejprve si definujeme pomocnou proměnnou *f* kterou inicializujeme na hodnotu *1* a poté ji postupně násobíme hodnotami *2* až *n*. Výraz ```c# f *= i;``` je zkrácený zápis výrazu ```c# f = f * i;```
+
+    ```c#
+    int n = 5;
+    int f = 1;
+    for (int i = 2; i <= n; i++)
+    {
+        f *= i;
+    }
+    ```
+
