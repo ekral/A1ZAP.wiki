@@ -140,7 +140,7 @@ Vyzkoušete si následující příklady naprogramovat sami a ověřte vaše ře
     }
     ```
 ##  Mocnina
-  - S pomocí cyklu bez využití knihovních metod vytvořte výpočet mocniny *x^y*, kdy exponent *y* i mocněnec *x* jsou celá čísla.  Nejprve si definujeme pomocnou proměnnou *mocnina* kterou inicializujeme na hodnotu proměnné *x* a poté ji postupně násobíme (y - 1)krát proměnnou *x* pomocí příkazu ```mocnina *= x;```. V běžném kódu bysme ale vlastní implementaci nevytvářeli a použili metodu *Math.Pow*.
+  - S pomocí cyklu bez využití knihovních metod vytvořte výpočet mocniny *x^y*, kdy exponent *y* i mocněnec *x* jsou celá čísla.  Nejprve si definujeme pomocnou proměnnou *mocnina* kterou inicializujeme na hodnotu proměnné *x* a poté ji postupně násobíme (y - 1)krát proměnnou *x* pomocí příkazu ```mocnina *= x;```. V běžném kódu bychom ale vlastní implementaci nevytvářeli a použili metodu *Math.Pow*.
 
     ```c#
     int x = 2;
