@@ -34,20 +34,13 @@ Vyzkoušejte si následující příklady naprogramovat sami a ověřte vaše ř
     double s = obvod / 2;
     double obsah = Math.Sqrt(s * (s - a) * (s - b) * (s - c));
     ```
-## Splátka hypotéky
-  - Vytvořte program pro výpočet výše [splátky hypotéky](http://www.aristoteles.cz/matematika/financni_matematika/hypoteka-vypocet.php) .
+## BMI Index
+  - Vytvořte program pro výpočet hodntoy [BMI Indexu](https://cs.wikipedia.org/wiki/Index_tělesné_hmotnosti).
     ```c#
-    int pocetLetSplaceni = 20;
-    double rocniUrokProcenta = 2;
-    double D = 1000000; // dluh
+    double hmotnost = 75;
+    double vyska = 1.87;
 
-    int n = pocetLetSplaceni * 12; // pocet mesicu splaceni
-    double i = rocniUrokProcenta / (12 * 100); // desetinne cislo
-
-    double v = 1 / (1 + i);
-    double splatka = (i * D) / (1 - Math.Pow(v, n));
-
-    Console.WriteLine($"Kdyz si pujcis {D} Kc a budes je splacet {pocetLetSplaceni} let, tak kazdy mesic budes platit {splatka:F2} Kc");
+    double BMI = hmotnost / (vyska * vyska);
     ```
 ## Splátka hypotéky
   - Vytvořte program pro výpočet výše [splátky hypotéky](http://www.aristoteles.cz/matematika/financni_matematika/hypoteka-vypocet.php) .
