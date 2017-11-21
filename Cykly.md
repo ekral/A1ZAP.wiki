@@ -1,7 +1,7 @@
 Vyzkoušete si následující příklady naprogramovat sami a ověřte vaše řešení se vzorovým řešením. V reálných programech používáme většinou cyklus **for** pokud známe předem počet opakování, cyklus **while** pokud předem neznáme počet opakování a cyklus **do-while** pokud neznáme počet opakování, ale chceme cyklus provést minimálně jednou. V některých následujících příkladech používáme cyklus *while* jen pro procvičení a v produkčním kódu bychom použili ve většině případů cyklus *for*.
 
-## Pomocí cyklu while a poté cyklu for vypište následující posloupnosti
-
+## Výpis posloupností
+  Pomocí cyklu while a poté cyklu for vypište následující posloupnosti:
   - **0,1,2,3,4** Nejprve definujeme iterační proměnnou a inicializujeme ji na hodnotu *0* příkazem ```int i = 0;``` poté otestujeme zda platí podmínka ```i < 5``` a pokud platí tak vypíšeme hodnotu proměnné *i* na konzoli a pak zvýšíme její hodnotu o *1* pomocí operátoru inkrementace  ```++i```. Pokud podmínka neplatí, tak se cyklus ukončí. Po inkrementaci se celý cyklus opakuje a znovu začíná testem podmínky. 
 
     ```c#
