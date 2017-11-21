@@ -129,7 +129,7 @@ Vyzkoušete si následující příklady naprogramovat sami a ověřte vaše ře
     }
     ```
 ##  Faktorial
-  - S pomocí cyklu bez využití knihovních metod vytvořte výpočet [faktoriálu](https://cs.wikipedia.org/wiki/Faktoriál). Nejprve si definujeme pomocnou proměnnou *f* kterou inicializujeme na hodnotu *1* a poté ji postupně násobíme hodnotami *2* až *n*. Výraz ```f *= i;``` je zkrácený zápis výrazu ```f = f * i;```
+  - S pomocí cyklu bez využití knihovních metod vytvořte výpočet [faktoriálu](https://cs.wikipedia.org/wiki/Faktoriál). Nejprve si definujeme pomocnou proměnnou *f* kterou inicializujeme na hodnotu *1* a poté ji postupně násobíme hodnotami *2* až *n*. Výraz ```f *= i``` je zkrácený zápis výrazu ```f = f * i```
 
     ```c#
     int n = 5;
@@ -137,6 +137,18 @@ Vyzkoušete si následující příklady naprogramovat sami a ověřte vaše ře
     for (int i = 2; i <= n; i++)
     {
         f *= i;
+    }
+    ```
+##  Mocnina
+  - S pomocí cyklu bez využití knihovních metod vytvořte výpočet mocniny *x^y*, kdy exponent *y* i mocněnec *x* jsou celá čísla.  Nejprve si definujeme pomocnou proměnnou *mocnina* kterou inicializujeme na hodnotu proměnné *x* a poté ji postupně násobíme (y - 1)krát proměnnou *x* pomocí příkazu ```mocnina *= x;```. V běžném kódu bysme ale vlastní implementaci nevytvářeli a použili metodu *Math.Pow*.
+
+    ```c#
+    int x = 2;
+    int y = 8;
+    int mocnina = x;
+    for (int i = 1; i < y; i++)
+    {
+        mocnina *= x;
     }
     ```
 
