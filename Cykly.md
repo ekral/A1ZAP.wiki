@@ -129,7 +129,7 @@ Vyzkoušete si následující příklady naprogramovat sami a ověřte vaše ře
     }
     ```
 ##  Faktorial
-  - S pomocí cyklu bez využití knihovních metod vytvořte výpočet [faktoriálu](https://cs.wikipedia.org/wiki/Faktoriál). Nejprve si definujeme pomocnou proměnnou *f* kterou inicializujeme na hodnotu *1* a poté ji postupně násobíme hodnotami *2* až *n*. Výraz ```c# f *= i;``` je zkrácený zápis výrazu ```c# f = f * i;```
+  - S pomocí cyklu bez využití knihovních metod vytvořte výpočet [faktoriálu](https://cs.wikipedia.org/wiki/Faktoriál). Nejprve si definujeme pomocnou proměnnou *f* kterou inicializujeme na hodnotu *1* a poté ji postupně násobíme hodnotami *2* až *n*. Výraz ```f *= i;``` je zkrácený zápis výrazu ```f = f * i;```
 
     ```c#
     int n = 5;
