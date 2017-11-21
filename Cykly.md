@@ -18,7 +18,7 @@ Pomocí cyklu while a poté cyklu for vypište následující posloupnosti:
        Console.WriteLine(i);
     }
     ```
-
+    
   - **10,11,12,13,14** Příklad je podobný jako předcházející, jen teď inicializujeme *i* na hodnotu *10* a cyklus se opakuje dokud platí podmínka ```i < 15```.
     ```c#
     int i = 10;
