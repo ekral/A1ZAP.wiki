@@ -31,7 +31,7 @@ To zda je číslo dělitelné bezezbytku jiným číslem můžeme zjistit pomoc�
     }
     ```
    
-* **Líché číslo** Postupujeme stejně jako u sudého čísla, jen zbytek po dělení dvěma musí být roven *1*, výraz v podmínce tedy budeo ```x % 2 == 1```.
+* **Líché číslo** Postupujeme stejně jako u sudého čísla, jen zbytek po dělení dvěma musí být roven *1*, výraz v podmínce tedy bude ```x % 2 == 1```.
 
     ```c#
     int x = 7;
@@ -39,4 +39,69 @@ To zda je číslo dělitelné bezezbytku jiným číslem můžeme zjistit pomoc�
     {
         System.Console.WriteLine("liche");
     }
+    ```
+## Maximum ze tří čísel
+Vypište hodnotu nejvěšího čísla ze tří čísel. Tento úkol má více různých řešení, my jej vyřešíme čistě pomocí podmínek, potom s využitím pomocné proměnné a nakonec s využitím metody *Max.Math*.
+
+* **Pomocí podmínek** Nejprve zjistíme, zda je *a > b*, pokud ano, tak víme, že *b* nemůže být největší protože je menší než *a*. Pak už nám stačí jen otestovat zda je *a > c* a pokud ano, tak je největší *a* jinak *c*. Pokud neplatí, že je *a > b* tak hodnota *a* není největší a pak už jen porovnáme hodnoty *b* a *c*.
+
+    ```c#
+    int a = 1;
+    int b = 3;
+    int c = 2;
+
+    if(a > b)
+    {
+        if(a > c)
+        {
+            Console.WriteLine(a);
+        }
+        else
+        {
+            Console.WriteLine(c);
+        }        
+    } 
+    else
+    {
+        if(b > c)
+        {
+            Console.WriteLine(b);
+        }
+        else
+        {
+            Console.WriteLine(c);
+        }
+    }
+    ```
+* **Pomocí pomocné proměnné** Nejprve si definujeme pomocnou proměnnou *pom* a přiřadíme jí hodnotu proměnné *a*. Pokud je pomocná proměnná *pom* menší než *b* tak jí přiřadíme hodnotu proměnné *b* a nakonec, pokud je hodnota pomocné proměnné *pom* menší než *b*, přiřadíme ji hodnotu proměnné *c*.
+
+    ```c#
+    int a = 1;
+    int b = 3;
+    int c = 2;
+
+    int pom = a;
+
+    if(pom < b)
+    {
+        pom = b;
+    }
+
+    if(pom < c)
+    {
+        pom = c;
+    }
+
+    Console.WriteLine(pom);
+    ```
+* **Pomocí metody *Math.Max*** Nejprve pomocí výrazu ```Math.Max(b, c)``` zjistíme zda má větší hodnotu proměnná *b* nebo *c* a výsledek potom porovnáme s hodnotou proměnné *a*.
+
+    ```c#
+    int a = 1;
+    int b = 3;
+    int c = 2;
+
+    int max = Math.Max(a, Math.Max(b, c));
+
+    Console.WriteLine(max);
     ```
