@@ -17,4 +17,26 @@ Pomocí podmíněného příkazu *if* otestujte a vypište hodnotu větší prom
         Console.WriteLine(b);
     }
     ```
+
+## Modulo
+To zda je číslo dělitelné bezezbytku jiným číslem můžeme zjistit pomocí modulo operátoru.  liché (zbytek po dělení dvěma je nulový) nebo dělitelné bezezbytku číslem 5 (zbytek po dělení pěti je nula)otestujte a vypište hodnotu větší proměnné ze dvou.
+
+* **Sudé číslo** Pomocí operátoru modulo ```x % 2 == 0``` otestujeme, zda je číslo sudé, tedy že číslo je bezezbytku dělitelné dvěma (zbytek po dělení dvěma je nulový).
+
+    ```c#
+    int x = 8;
+    if(x % 2 == 0)
+    {
+        System.Console.WriteLine("sude");
+    }
+    ```
    
+* **Líché číslo** Postupujeme stejně jako u sudého čísla, jen zbytek po dělení dvěma musí být roven *1* Pomocí operátoru modulo ```x % 2 == 1```.
+
+    ```c#
+    int x = 7;
+    if(x % 2 == 1)
+    {
+        System.Console.WriteLine("liche");
+    }
+    ```
