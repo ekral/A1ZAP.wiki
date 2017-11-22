@@ -19,7 +19,7 @@ Pomocí podmíněného příkazu *if* otestujte a vypište hodnotu větší prom
     ```
 
 ## Modulo
-To zda je číslo dělitelné bezezbytku jiným číslem můžeme zjistit pomocí modulo operátoru.  liché (zbytek po dělení dvěma je nulový) nebo dělitelné bezezbytku číslem 5 (zbytek po dělení pěti je nula)otestujte a vypište hodnotu větší proměnné ze dvou.
+To zda je číslo dělitelné bezezbytku jiným číslem můžeme zjistit pomocí modulo operátoru, což který vrací zbytek po celočíselném dělení, například výraz ``` 8 % 3```, vrátí číslo 2, protože číslo 3 se vejde do čísla 8 beze zbytku dvakrát a *8 - (3 * 2)* je *2*.
 
 * **Sudé číslo** Pomocí operátoru modulo ```x % 2 == 0``` otestujeme, zda je číslo sudé, tedy že číslo je bezezbytku dělitelné dvěma (zbytek po dělení dvěma je nulový).
 
@@ -31,7 +31,7 @@ To zda je číslo dělitelné bezezbytku jiným číslem můžeme zjistit pomoc�
     }
     ```
    
-* **Líché číslo** Postupujeme stejně jako u sudého čísla, jen zbytek po dělení dvěma musí být roven *1* Pomocí operátoru modulo ```x % 2 == 1```.
+* **Líché číslo** Postupujeme stejně jako u sudého čísla, jen zbytek po dělení dvěma musí být roven *1*, výraz v podmínce tedy budeo ```x % 2 == 1```.
 
     ```c#
     int x = 7;
