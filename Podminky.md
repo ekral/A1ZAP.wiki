@@ -1,4 +1,4 @@
-Vyzkoušete si následující příklady naprogramovat sami a ověřte vaše řešení se vzorovým řešením.
+Vyzkoušete si následující příklady naprogramovat sami a ověřte vaše řešení se vzorovým řešením. Pokud je v kódu uvedeno hledání maxima, zamyslete se, a vytvořte variantu pro hledání minima.
 
 ## Větší ze dvou čísel
 Pomocí podmíněného příkazu *if* otestujte a vypište hodnotu větší proměnné ze dvou.
