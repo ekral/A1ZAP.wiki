@@ -40,6 +40,15 @@ To zda je číslo dělitelné bezezbytku jiným číslem můžeme zjistit pomoc�
         System.Console.WriteLine("liche");
     }
     ```
+* **Číslo dělitelné beze zbytku 5** Postupujeme stejně jako u sudého čísla, zbytek po dělení *5* musí být roven *0*.
+
+    ```c#
+    int x = 5;
+    if(x % 5 == 1)
+    {
+        System.Console.WriteLine("delitelny beze zbytku 5");
+    }
+    ```
 ## Maximum ze tří čísel
 Vypište hodnotu nejvěšího čísla ze tří čísel. Tento úkol má více různých řešení, my jej vyřešíme čistě pomocí podmínek, potom s využitím pomocné proměnné a nakonec s využitím metody *Max.Math*.
 
