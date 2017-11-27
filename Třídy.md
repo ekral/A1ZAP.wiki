@@ -108,7 +108,7 @@ Vytvoříme čtyři různé varianty (bez zapouzdření, s Getterem a Setterem, 
     ```
 3. **Se zapouzdřením a s využitím Property** - poloměr bude Property 
 
-    S pomocí property můžeme zápis Getteru a Setteru zjednodušit. Privátní field (backing field) začíná dle jmenné konvence podtržítkem, například _polomer, tak abychom ho snadněji v kódu poznali a nepoužívali ho přímo. Vlastní název property začíná dle jmenné konence vždy velkým písmenem.
+    S pomocí property můžeme zápis Getteru a Setteru zjednodušit. Privátní field (backing field) začíná dle jmenné konvence podtržítkem, například _polomer, tak abychom ho snadněji v kódu poznali a nepoužívali ho přímo. Vlastní název property začíná dle jmenné konvence vždy velkým písmenem.
 
     ```c#
     class Kruh
