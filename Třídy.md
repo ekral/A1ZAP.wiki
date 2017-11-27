@@ -51,7 +51,7 @@ Vytvoříme se čtyřy příklady různé varianty (bez zapouzdření, se getter
         }  
     }
     ```
-2. **Se zapouzdřením a s použitím Getteru a Setteru** - poloměr je private. 
+2. **Se zapouzdřením a s využitím Getteru a Setteru** - poloměr je private. 
 
     Pomocí klíčového slova **private** skryjeme field *polomer* a přistupujeme k němu pomocí metod *GetPolomer* a *SetPolomer*. Metodu *SetPolomer* použiji i v konstruktoru a všude tam, kde chci přistupovat k fieldu *polomer*.
 
@@ -106,7 +106,7 @@ Vytvoříme se čtyřy příklady různé varianty (bez zapouzdření, se getter
         }  
     }
     ```
-3. **Se zapouzdřením s využitím Property** - poloměr bude Property 
+3. **Se zapouzdřením a s využitím Property** - poloměr bude Property 
 
     S pomocí property můžeme zápis getteru a setteru zjednodušit. Privátní field (backing field) začíná dle jmenné konvence podtržítkem, například _polomer, tak abychom ho snadněji v kódu poznali a nepoužívali ho přímo. Vlastní název property začíná dle jmenné konence vždy velkým písmenem.
 
@@ -163,7 +163,7 @@ Vytvoříme se čtyřy příklady různé varianty (bez zapouzdření, se getter
         }  
     }
     ```
-4. **Se zapouzdřením s využitím Auto-Implemented Property** - poloměr bude Auto-Implemented Property 
+4. **Se zapouzdřením a s využitím Auto-Implemented Property** - poloměr bude Auto-Implemented Property 
 
     Zapouzdření používáme proto, že chceme do budoucna přidat do getteru nebo setteru nějaký kód, například logování změn. Pokud ale zatím jen přistupujeme k *backing fieldu*, můžeme použít Auto-Implemented Property, což je zjednodušený zápis Property. A až budeme chtít v budoucnu nějaký kód do get nebo set části přidat, tak ji rozepíšeme z Auto-Implemented property na plnou Property. Auto-Implemented Property budeme v kódu používat nejčastěji.
 
