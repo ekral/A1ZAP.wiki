@@ -32,7 +32,7 @@ Vytvoříme se čtyřy příklady různé varianty (bez zapouzdření, se getter
         }
     }
     ```
-Použití:
+    Použití:
 
     ```c#
     static void Main(string[] args)
@@ -51,9 +51,9 @@ Použití:
         }  
     }
     ```
-2. **Se zapouzdřením a s použitím Getteru a Setteru** - poloměr je private
+2. **Se zapouzdřením a s použitím Getteru a Setteru** - poloměr je private. 
 
-Pomocí klíčového slova **private** skryjeme field *polomer* a přistupujeme k němu pomocí metod *GetPolomer* a *SetPolomer*. Metodu *SetPolomer* použiji i v konstruktoru a všude tam, kde chci přistupovat k fieldu *polomer*.
+    Pomocí klíčového slova **private** skryjeme field *polomer* a přistupujeme k němu pomocí metod *GetPolomer* a *SetPolomer*. Metodu *SetPolomer* použiji i v konstruktoru a všude tam, kde chci přistupovat k fieldu *polomer*.
 
     ```c#
     class Kruh
@@ -88,8 +88,7 @@ Pomocí klíčového slova **private** skryjeme field *polomer* a přistupujeme 
         }
     }
     ```
-Použití:
-
+    Použití:
     ```c#
     static void Main(string[] args)
     {
