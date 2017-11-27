@@ -6,15 +6,17 @@ Třída bude mít *poloměr*,*parametrický konstruktor s poloměrem* a metody, 
 - vytvořte kód který vypíše obsah a obvod proměnné kruhu *k1*
 - definujte proměnnou *o2* typu Kruh a kód, který porovná, zda má kruh *k1* stejný poloměr jako kruh *k2*.
 
-1. Varianta **Bez zapouzdření**, poloměr je *public field*
+Vytvoříme se čtyřy příklady různé varianty (bez zapouzdření, se getterem a setterem, s full property a s autoimplemented property). V reálném kódu se ale vždy používají fieldy zapouzdřené, tedy skryté pomocí klíčového slova *private* nebo *protected*. Public mohou být jen Property. Gettery a settery se v jazyce C# nepoužívají, protože jazyk nabízí zjednodušený zápis pomocí property. Ale například jazyk Java property nemá a tam nam nezbývá nic jiného, než gettery a settery používat.
+
+1. Varianta **Bez zapouzdření** - poloměr je *public field*
     ```c#
     class Kruh
     {
         public double polomer;
 
-        public Kruh(double delkaStrany)
+        public Kruh(double polomer)
         {
-            this.polomer = delkaStrany;
+            this.polomer = polomer;
         }
 
         public double Obvod()
@@ -30,18 +32,76 @@ Třída bude mít *poloměr*,*parametrický konstruktor s poloměrem* a metody, 
         }
     }
     ```
-    Použití
+Použití:
+
     ```c#
     static void Main(string[] args)
     {
-        Kruh k1 = new Kruh(2);
+        Kruh k1 = new Kruh(1.0);
         double obvod = k1.Obvod();            
         double obsah = k1.Obsah();
         Console.WriteLine($"Kruh ma polomer {k1.polomer}, obvod {obvod} a obsah {obsah}");   
 
-        Kruh k2 = new Kruh(2);
+        Kruh k2 = new Kruh(3.0);
 
+        k1.polomer = 3.0;
         if(k1.polomer == k2.polomer)
+        {
+            Console.WriteLine("kruh k1 a k2 ma stejny polomer");
+        }  
+    }
+    ```
+2. **Se zapouzdřením a s použitím Getteru a Setteru** - poloměr je private
+
+Pomocí klíčového slova **private** skryjeme field *polomer* a přistupujeme k němu pomocí metod *GetPolomer* a *SetPolomer*. Metodu *SetPolomer* použiji i v konstruktoru a všude tam, kde chci přistupovat k fieldu *polomer*.
+
+    ```c#
+    class Kruh
+    {
+        private double polomer;
+
+        public Kruh(double polomer)
+        {
+            SetPolomer(polomer);
+        }
+
+        public double GetPolomer()
+        {
+            return polomer;
+        }
+
+        public void SetPolomer(double polomer)
+        {
+            this.polomer = polomer;
+        }
+
+        public double Obvod()
+        {
+            double obvod = 2.0 * Math.PI * polomer;
+            return obvod;
+        }
+
+        public double Obsah()
+        {
+            double obsah = Math.PI * polomer * polomer;
+            return obsah;
+        }
+    }
+    ```
+Použití:
+
+    ```c#
+    static void Main(string[] args)
+    {
+        Kruh k1 = new Kruh(1.0);
+        double obvod = k1.Obvod();            
+        double obsah = k1.Obsah();
+        Console.WriteLine($"Kruh ma polomer {k1.GetPolomer()}, obvod {obvod} a obsah {obsah}");   
+
+        Kruh k2 = new Kruh(3.0);
+
+        k1.SetPolomer(3.0);
+        if(k1.GetPolomer() == k2.GetPolomer())
         {
             Console.WriteLine("kruh k1 a k2 ma stejny polomer");
         }  
