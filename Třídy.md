@@ -2,9 +2,9 @@ Vyzkoušete si následující příklady naprogramovat sami a ověřte vaše ře
 
 ### **Vytvořte třídu pro kruh**
 Třída bude mít *poloměr*,*parametrický konstruktor s poloměrem* a metody, které vrátí *obvod* a *obsah*. Dále vytvořte ukázkový kód použití třídy kruh:
-- definujte proměnnou k1 typu Kruh
-- vytvořte kód který vypíše obsah a obvod proměnné kruhu k1
-- definujte proměnnou o2 typu Kruh a kód, který porovná, zda má kruh k1 stejný poloměr jako kruh k2..
+- definujte proměnnou *k1* typu *Kruh*
+- vytvořte kód který vypíše obsah a obvod proměnné kruhu *k1*
+- definujte proměnnou *o2* typu Kruh a kód, který porovná, zda má kruh *k1* stejný poloměr jako kruh *k2*.
 
 1. Varianta **Bez zapouzdření**, poloměr je *public field*
     ```c#
