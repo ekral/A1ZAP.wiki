@@ -51,7 +51,8 @@ Třída bude mít *poloměr*,*parametrický konstruktor s poloměrem* a metody, 
 ### **Vytvořte třídu pro výpočet splátky [úroku](http://www.aristoteles.cz/matematika/financni_matematika/hypoteka-vypocet.php)** 
 Následující řešení je zjednodušené a chybí v něm zapouzdření a možná optimalizace.
 
-    - Definice třídy
+- Definice třídy
+
     ```c#
     class Hypoteka
     {
@@ -85,7 +86,7 @@ Následující řešení je zjednodušené a chybí v něm zapouzdření a možn
         }
     }
     ```
-    - Použití
+- Použití
     ```c#
     static void Main(string[] args)
     {
