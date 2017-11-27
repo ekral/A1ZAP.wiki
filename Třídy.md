@@ -6,7 +6,7 @@ Třída bude mít *poloměr*,*parametrický konstruktor s poloměrem* a metody, 
 - vytvořte kód který vypíše obsah a obvod proměnné kruhu *k1*
 - definujte proměnnou *o2* typu Kruh a kód, který porovná, zda má kruh *k1* stejný poloměr jako kruh *k2*.
 
-Vytvoříme čtyři různé varianty (bez zapouzdření, s getterem a setterem, s Property a s Auto-Implemented Property). V reálném kódu se ale vždy používají fieldy zapouzdřené, tedy skryté pomocí klíčového slova *private* nebo *protected*. Public mohou být jen Property. Gettery a settery se v jazyce C# nepoužívají, protože jazyk nabízí zjednodušený zápis pomocí Property. Ale například jazyk Java Property nemá a tam nam nezbývá nic jiného, než gettery a settery používat.
+Vytvoříme čtyři různé varianty (bez zapouzdření, s Getterem a Setterem, s Property a s Auto-Implemented Property). V reálném kódu se ale vždy používají fieldy zapouzdřené, tedy skryté pomocí klíčového slova *private* nebo *protected*. Public mohou být jen Property. Gettery a settery se v jazyce C# nepoužívají, protože jazyk nabízí zjednodušený zápis pomocí Property. Ale například jazyk Java Property nemá a tam nam nezbývá nic jiného, než gettery a settery používat.
 
 1. Varianta **Bez zapouzdření** - poloměr je *public field*
     ```c#
@@ -108,7 +108,7 @@ Vytvoříme čtyři různé varianty (bez zapouzdření, s getterem a setterem, 
     ```
 3. **Se zapouzdřením a s využitím Property** - poloměr bude Property 
 
-    S pomocí property můžeme zápis getteru a setteru zjednodušit. Privátní field (backing field) začíná dle jmenné konvence podtržítkem, například _polomer, tak abychom ho snadněji v kódu poznali a nepoužívali ho přímo. Vlastní název property začíná dle jmenné konence vždy velkým písmenem.
+    S pomocí property můžeme zápis Getteru a Setteru zjednodušit. Privátní field (backing field) začíná dle jmenné konvence podtržítkem, například _polomer, tak abychom ho snadněji v kódu poznali a nepoužívali ho přímo. Vlastní název property začíná dle jmenné konence vždy velkým písmenem.
 
     ```c#
     class Kruh
