@@ -6,7 +6,7 @@ Třída bude mít *poloměr*,*parametrický konstruktor s poloměrem* a metody, 
 - vytvořte kód který vypíše obsah a obvod proměnné kruhu *k1*
 - definujte proměnnou *o2* typu Kruh a kód, který porovná, zda má kruh *k1* stejný poloměr jako kruh *k2*.
 
-Vytvoříme se čtyřy příklady různé varianty (bez zapouzdření, se getterem a setterem, s full property a s autoimplemented property). V reálném kódu se ale vždy používají fieldy zapouzdřené, tedy skryté pomocí klíčového slova *private* nebo *protected*. Public mohou být jen Property. Gettery a settery se v jazyce C# nepoužívají, protože jazyk nabízí zjednodušený zápis pomocí property. Ale například jazyk Java property nemá a tam nam nezbývá nic jiného, než gettery a settery používat.
+Vytvoříme čtyři různé varianty (bez zapouzdření, s getterem a setterem, s Property a s Auto-Implemented Property). V reálném kódu se ale vždy používají fieldy zapouzdřené, tedy skryté pomocí klíčového slova *private* nebo *protected*. Public mohou být jen Property. Gettery a settery se v jazyce C# nepoužívají, protože jazyk nabízí zjednodušený zápis pomocí Property. Ale například jazyk Java Property nemá a tam nam nezbývá nic jiného, než gettery a settery používat.
 
 1. Varianta **Bez zapouzdření** - poloměr je *public field*
     ```c#
@@ -190,7 +190,7 @@ Vytvoříme se čtyřy příklady různé varianty (bez zapouzdření, se getter
         }
     }
     ```
-    Použití zůstává stejné jako u full Property:
+    Použití Auto-Implemented Propery je stejné jako u Property:
     ```c#
     static void Main(string[] args)
     {
