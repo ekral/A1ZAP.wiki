@@ -106,6 +106,63 @@ Vytvoříme se čtyřy příklady různé varianty (bez zapouzdření, se getter
         }  
     }
     ```
+3. **Se zapouzdřením s využitím full Property** - poloměr bude full property 
+
+    S pomocí property můžeme zápis getteru a setteru zjednodušit. Privátní field (backing field) začíná dle jmenné konvence podtržítkem, například _polomer, tak abychom ho snadněji v kódu poznali a nepoužívali ho přímo. Vlastní název property začíná vždy velkým písmenem.
+
+    ```c#
+    class Kruh
+    {
+        private double _polomer;
+
+        public double Polomer
+        {
+            get
+            {
+                return _polomer;
+            }
+            set
+            {
+                _polomer = value;
+            }
+        }
+
+        public Kruh(double polomer)
+        {
+            Polomer = polomer;
+        }
+
+        public double Obvod()
+        {
+            double obvod = 2.0 * Math.PI * Polomer;
+            return obvod;
+        }
+
+        public double Obsah()
+        {
+            double obsah = Math.PI * Polomer * Polomer;
+            return obsah;
+        }
+    }
+    ```
+    V kódu potom přistupujeme k property jako k fieldům, ale poznáme je tak, že dle jmenné konvence začíná jejich název velkým písmenem:
+    ```c#
+    static void Main(string[] args)
+    {
+        Kruh k1 = new Kruh(1.0);
+        double obvod = k1.Obvod();            
+        double obsah = k1.Obsah();
+        Console.WriteLine($"Kruh ma polomer {k1.Polomer}, obvod {obvod} a obsah {obsah}");   
+
+        Kruh k2 = new Kruh(3.0);
+
+        k1.Polomer = 3.0;
+        if(k1.Polomer == k2.Polomer)
+        {
+            Console.WriteLine("kruh k1 a k2 ma stejny polomer");
+        }  
+    }
+    ```
 
 ### **Vytvořte třídu pro výpočet splátky [úroku](http://www.aristoteles.cz/matematika/financni_matematika/hypoteka-vypocet.php)** 
 Následující řešení je zjednodušené a chybí v něm zapouzdření a možná optimalizace.
