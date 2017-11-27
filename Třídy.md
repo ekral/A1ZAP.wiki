@@ -106,9 +106,9 @@ Vytvoříme se čtyřy příklady různé varianty (bez zapouzdření, se getter
         }  
     }
     ```
-3. **Se zapouzdřením s využitím full Property** - poloměr bude full property 
+3. **Se zapouzdřením s využitím Property** - poloměr bude Property 
 
-    S pomocí property můžeme zápis getteru a setteru zjednodušit. Privátní field (backing field) začíná dle jmenné konvence podtržítkem, například _polomer, tak abychom ho snadněji v kódu poznali a nepoužívali ho přímo. Vlastní název property začíná vždy velkým písmenem.
+    S pomocí property můžeme zápis getteru a setteru zjednodušit. Privátní field (backing field) začíná dle jmenné konvence podtržítkem, například _polomer, tak abychom ho snadněji v kódu poznali a nepoužívali ho přímo. Vlastní název property začíná dle jmenné konence vždy velkým písmenem.
 
     ```c#
     class Kruh
@@ -163,7 +163,51 @@ Vytvoříme se čtyřy příklady různé varianty (bez zapouzdření, se getter
         }  
     }
     ```
+4. **Se zapouzdřením s využitím Auto-Implemented Property** - poloměr bude Auto-Implemented Property 
 
+    Zapouzdření používáme proto, že chceme do budoucna přidat do getteru nebo setteru nějaký kód, například logování změn. Pokud ale zatím jen přistupujeme k *backing fieldu*, můžeme použít Auto-Implemented Property, což je zjednodušený zápis Property. A až budeme chtít v budoucnu nějaký kód do get nebo set části přidat, tak ji rozepíšeme z Auto-Implemented property na plnou Property. Auto-Implemented Property budeme v kódu používat nejčastěji.
+
+    ```c#
+    class Kruh
+    {
+        public double Polomer { get; set; }
+
+        public Kruh(double polomer)
+        {
+            Polomer = polomer;
+        }
+
+        public double Obvod()
+        {
+            double obvod = 2.0 * Math.PI * Polomer;
+            return obvod;
+        }
+
+        public double Obsah()
+        {
+            double obsah = Math.PI * Polomer * Polomer;
+            return obsah;
+        }
+    }
+    ```
+    Použití zůstává stejné jako u full Property:
+    ```c#
+    static void Main(string[] args)
+    {
+        Kruh k1 = new Kruh(1.0);
+        double obvod = k1.Obvod();            
+        double obsah = k1.Obsah();
+        Console.WriteLine($"Kruh ma polomer {k1.Polomer}, obvod {obvod} a obsah {obsah}");   
+
+        Kruh k2 = new Kruh(3.0);
+
+        k1.Polomer = 3.0;
+        if(k1.Polomer == k2.Polomer)
+        {
+            Console.WriteLine("kruh k1 a k2 ma stejny polomer");
+        }  
+    }
+    ```
 ### **Vytvořte třídu pro výpočet splátky [úroku](http://www.aristoteles.cz/matematika/financni_matematika/hypoteka-vypocet.php)** 
 Následující řešení je zjednodušené a chybí v něm zapouzdření a možná optimalizace.
 
