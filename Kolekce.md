@@ -1,7 +1,7 @@
 Vyzkoušete si následující příklady naprogramovat sami a ověřte vaše řešení se vzorovým řešením. V reálných programech používáme většinou metody z knihovny LINQ jako je *Max()*, *Sum()* a *Average()*.
 
 ## Studenti
-Vytvořte třídu reprezentující studenta se jménem a počtem bodů z testu. Dále definujte dynamické pole studentů a incializujte jej tak aby v něm byly čtyři instance studentů. Vypište jména a body všech studentů na terminál. Dále spočítejte průměrný počet bodů studentů v poli a napište kód, který najde a vypíše jméno a body studenta s nejvyšším početem bodů.
+Vytvořte třídu reprezentující studenta se jménem a počtem bodů z testu. Dále definujte dynamické pole studentů a incializujte jej tak aby v něm byly čtyři instance studentů. Vypište jména a body všech studentů na terminál. Dále spočítejte průměrný počet bodů studentů v poli a napište kód, který najde a vypíše jméno a body studenta s nejvyšším počtem bodů.
   - Nejprve nadefinujeme třídu rezprezentující studenta se jménem a počtem bodů z testu.
     ```c#
     class Student
