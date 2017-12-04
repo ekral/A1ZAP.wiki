@@ -2,7 +2,7 @@ Vyzkoušete si následující příklady naprogramovat sami a ověřte vaše ře
 
 ## Studenti
 Vytvořte třídu reprezentující studenta se jménem a počtem bodů z testu. Dále definujte dynamické pole studentů a incializujte jej tak aby v něm byly čtyři instance studentů. Vypište jména a body všech studentů na terminál. Dále spočítejte průměrný počet bodů studentů v poli a napište kód, který najde a vypíše jméno a body studenta s nejvyšším početem bodů.
-  - Nejprve se nadefinujeme třídu rezprezentující studenta se jménem a počtem bodů z testu.
+  - Nejprve nadefinujeme třídu rezprezentující studenta se jménem a počtem bodů z testu.
     ```c#
     class Student
     {
@@ -17,7 +17,7 @@ Vytvořte třídu reprezentující studenta se jménem a počtem bodů z testu. 
     }
     ```
 
-  - Poté si nadefinujeme dynamické pole studentů a inicializujeme jej s pomoc čtyř instancí studentů (objektů bez jména)
+  - Poté nadefinujeme dynamické pole studentů a inicializujeme jej s pomoc čtyř instancí studentů (objektů bez jména)
 
     ```c#
     List<Student> studenti = new List<Student>()
