@@ -62,15 +62,14 @@ Vytvořte třídu reprezentující studenta se jménem a počtem bodů z testu. 
 - Pro určení studenta s nejvyšším počtem bodů si nejdříve definuji proměnnou *nejlepsi* a přiřadím jí referenci na prvního studenta v dynamickém poli, kterou můžu získat pomocí metody *First*  ```studenti.First()```, alternativně je možné použít zápis ```studenti[0]```. Dále procházím všechny studenty pomocí cyklu *foraech* a pokud najdu studenta s vyším počtem bodů, než má student v proměnné *nejlepší* tak přiřadím proměnné nejlepší referenci na aktuálního studenta. Nakonec po skončení cyklu vypíšu hodnoty nejlepšího studenta.
 
     ```c#
-    double sum = 0.0;
+    Student nejlepsi = studenti.First();
     foreach(Student student in studenti)
     {
-        sum += student.Body;
+        if(student.Body > nejlepsi.Body)
+        {
+            nejlepsi = student;
+        }
     }
 
-    double prumer = sum / studenti.Count;
-    ```
-    Alternativně můžeme použít metodu knihovny *LINQ* a *lambda epression*, ale toto řešení probereme až v příštím semestru. 
-    ```c#
-    double sum = studenti.Sum(student => student.Body);
+    System.Console.WriteLine($"{nejlepsi.Jmeno} {nejlepsi.Body}");
     ```
